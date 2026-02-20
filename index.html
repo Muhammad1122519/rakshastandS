@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rickshaw Stand</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            background: #000; /* backup اگر image نہ لوڈ ہو */
+        }
+
+        .container {
+            position: relative;
+            min-height: 100vh;
+            background-image: url(background.jpg); /* تمہاری background image کا path */
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        h1.heading {
+            text-align: center;
+            padding: 30px 20px 20px;
+            color: white;
+            font-size: 3rem;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+            background: linear-gradient(to bottom, rgba(0,0,0,0.5), transparent);
+        }
+
+        .rakshastand {
+            position: absolute;
+            inset: 0;
+            
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            
+            gap: 80px;        
+            padding: 0 20px;
+        }
+
+        .riksha {
+            text-align: center;
+            padding: 25px 35px;
+            border-radius: 20px;
+            
+           
+        }
+
+        img {
+            width: 200px;           
+            height: auto;
+            display: block;
+            margin: 0 auto 15px auto;
+
+         
+        }
+
+        h2 {
+            font-size: 1.6rem;
+            color: white;
+            text-shadow: 1px 1px 4px black;
+            margin-top: 10px;
+        }
+       
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1 class="heading">Rickshaw Stand in Gulbarg</h1>
+
+        <div class="rakshastand">
+            <div class="riksha">
+                <h2>riksha 1</h2>
+                <img src="picture.png" alt="riksha 3">
+
+            </div>
+
+            <div class="riksha">
+                <h2>riksha 2</h2>
+                <img src="picture.png" alt="riksha 3">
+
+            </div>
+
+            <div class="riksha">
+                <img src="picture.png" alt="riksha 3">
+                <h2>riksha 3</h2>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
